@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "brand": "Aquafina",
+    "size": "500ml",
+    "price": 20,
+    "material": "Plastic",
+    "weight": "15g",
+    "usageDuration": "1 month",
+    "suitableFor": "Cold drinks only",
+    "image": "https://example.com/images/aquafina-500ml.jpg"
+  },
+  {
+    "id": 2,
+    "brand": "Kinley",
+    "size": "1L",
+    "price": 35,
+    "material": "Plastic",
+    "weight": "25g",
+    "usageDuration": "1-2 months",
+    "suitableFor": "Cold drinks only",
+    "image": "https://example.com/images/kinley-1l.jpg"
+  },
+  {
+    "id": 3,
+    "brand": "Nestlé Pure Life",
+    "size": "1.5L",
+    "price": 50,
+    "material": "Plastic",
+    "weight": "30g",
+    "usageDuration": "2 months",
+    "suitableFor": "Cold drinks only",
+    "image": "https://example.com/images/nestle-1_5l.jpg"
+  },
+  {
+    "id": 4,
+    "brand": "Glanbia",
+    "size": "750ml",
+    "price": 40,
+    "material": "Glass",
+    "weight": "500g",
+    "usageDuration": "3+ years",
+    "suitableFor": "Hot & Cold drinks",
+    "image": "https://example.com/images/glanbia-750ml.jpg"
+  },
+  {
+    "id": 5,
+    "brand": "Mum",
+    "size": "2L",
+    "price": 60,
+    "material": "Plastic",
+    "weight": "40g",
+    "usageDuration": "2 months",
+    "suitableFor": "Cold drinks only",
+    "image": "https://example.com/images/mum-2l.jpg"
+  }
+]
